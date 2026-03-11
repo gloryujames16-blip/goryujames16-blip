@@ -6,14 +6,19 @@ Building the future of intelligent machines from Osun, Nigeria. 🇳🇬
 ---
 
 ## 🚀 About Me
-- 🔭 **Current Focus:** Integrating Large Language Models (LLMs) with robotic systems.
-- 🌱 **Learning:** ROS 2, Python for AI, and advanced Prompt Engineering.
-- 💡 **Goal:** To create AI that doesn't just think, but *moves* and *helps* in the real world.
+- 🔭 **Current Focus:** Integrating **Machine Learning (ML)** models with robotic systems.
+- 🌱 **Learning:** Deepening my knowledge in **ML algorithms** and autonomous decision-making.
+- 💡 **Goal:** To bridge the gap between AI software and Robotics hardware.
 
 ## 🛠 My Tech Lab
-- **Brain (AI):** Generative AI, LLMs, Neural Networks.
-- **Body (Robotics):** Microcontrollers, Kinematics, Simulation.
-- **Code:** Python, C++, Markdown.
+- **Languages:** Python, C++, Java, HTML
+- **Intelligence:** Machine Learning (ML), Generative AI, LLMs
+- **Hardware:** Robotics logic, Microcontrollers, Kinematics
+
+## 🌱 Leveling Up
+- 🧠 **Machine Learning:** Training models to make robots smarter and more autonomous.
+- 🤖 **Robotics Integration:** Using **C++** and **Python** to bridge code and hardware.
+- 🌐 **Web Interfaces:** Building dashboards with **HTML** and **Java** to monitor AI systems.
 
 ---
 *“The best way to predict the future is to code it.”*
